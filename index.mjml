@@ -1,0 +1,327 @@
+<mjml>
+  <!-- <mj-head>
+    <mj-font name="Helvelica" />
+    <mj-style inline>
+      /* Hide on mobile (<480px) */ @media only screen and (max-width: 580px) {
+      .hide-mobile { display: none !important; } } /* Hide on desktop (≥481px)
+      */ @media only screen and (min-width: 580px) { .hide-desktop { display:
+      none !important; } } .tight-text { padding: 0 !important; line-height: 1.2
+      !important; margin: 0 !important; } .tight-text h2, .tight-text p {
+      margin: 0 !important; padding: 0 0 4px 0 !important; line-height: 1.2
+      !important; }
+    </mj-style>
+    <mj-attributes>
+      <mj-all font-family="Arial, Helvetica, sans-serif" />
+      <mj-text line-height="1.5" />
+      <mj-text font-size="16px" />
+    </mj-attributes>
+  </mj-head> -->
+
+  <mj-head>
+    <mj-font name="Helvetica" />
+    <mj-style inline>
+      /* Your existing styles */ @media only screen and (max-width: 580px) {
+      .hide-mobile { display: none !important; } } @media only screen and
+      (min-width: 580px) { .hide-desktop { display: none !important; } } /*
+      OUTLOOK.COM WEB FIX - Add this */ @media screen and (min-width: 600px) {
+      *[class*="owa"] .mj-column-per-50 { max-width: 50% !important; width: 50%
+      !important; } *[class*="owa"] .mj-column-per-15 { max-width: 15%
+      !important; width: 15% !important; } *[class*="owa"] .mj-column-per-80 {
+      max-width: 80% !important; width: 80% !important; } *[class*="owa"]
+      .mj-column-per-5 { max-width: 5% !important; width: 5% !important; } }
+      .tight-text { padding: 0 !important; line-height: 1.2 !important; margin:
+      0 !important; } .tight-text h2, .tight-text p { margin: 0 !important;
+      padding: 0 0 4px 0 !important; line-height: 1.2 !important; }
+    </mj-style>
+
+    <mj-attributes>
+      <mj-all font-family="Arial, Helvetica, sans-serif" />
+      <mj-text line-height="1.5" font-size="16px" />
+    </mj-attributes>
+  </mj-head>
+
+  <mj-body>
+    <!-- oep header -->
+    <mj-section background-color="#181C62" padding="0"
+      ><mj-column width="600px">
+        <mj-image
+          width="400px"
+          src="https://imgur.com/fyDNC19.png"
+          align="left"
+        /> </mj-column
+    ></mj-section>
+
+    <!-- oep image -->
+    <mj-section
+      background-url="https://imgur.com/iWkTXQl.png"
+      padding-top="200px"
+      background-repeat="no-repeat"
+      background-size="cover"
+    >
+      <mj-column width="100px"></mj-column>
+      <mj-column width="500px" background-color="#181C62" padding="20px 0px">
+        <mj-text color="white">
+          <h1>Fuel Your Innovation with NTU Interns</h1>
+          <p>
+            The NTU Entrepreneurship Academy (NTUpreneur) invites you to
+            consider our top 2nd- and 3rd-year undergraduates for your talent
+            acquisition needs.
+          </p>
+          <p>
+            Through our flagship Overseas Entrepreneurship Programme (OEP), we
+            select high-performing students for internships with overseas
+            start-ups and technology-driven companies, equipping them with
+            practical experience in global innovation environments.
+          </p>
+        </mj-text>
+
+        <mj-button
+          background-color="#181C62"
+          border="1px solid white"
+          href="https://forms.office.com/pages/responsepage.aspx?id=SJPOFSq-K0aPwOF2WpsgSgoIf66Q5jpJrrQeJlY2LWRUM1RZUEYyMkUxR0tPRjcwNFBCMkxQMkZSOC4u&route=shorturl"
+          align="left"
+        >
+          <h4>Register your interest</h4>
+        </mj-button>
+      </mj-column></mj-section
+    >
+
+    <!-- what sets us apart -->
+
+    <mj-section css-class="hide-desktop" padding="0">
+      <mj-column vertical-align="middle" padding="0">
+        <mj-image
+          width="30px"
+          src="https://imgur.com/0vVd6ne.png"
+          align="left"
+        />
+      </mj-column>
+    </mj-section>
+
+    <mj-section>
+      <mj-group>
+        <mj-column
+          css-class="hide-mobile"
+          width="80px"
+          vertical-align="middle"
+          padding="0"
+        >
+          <mj-image
+            width="70px"
+            src="https://imgur.com/0vVd6ne.png"
+            align="left"
+          />
+        </mj-column>
+
+        <mj-column width="500px" vertical-align="middle">
+          <mj-text
+            font-size="35px"
+            align="left"
+            color="#181C62"
+            line-height="0.8"
+            ><p>What sets us apart?</p></mj-text
+          >
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-section>
+      <mj-column width="80%" padding="0 25px">
+        <mj-text font-size="16px" color="#181C62" css-class="tight-text">
+          <h2>Access Familiar Talents</h2>
+        </mj-text>
+        <mj-text font-size="20px" css-class="tight-text" padding-bottom="20px">
+          <p>Engage bright NTU students with a passion for entrepreneurship.</p>
+        </mj-text>
+        <mj-spacer height="20px" />
+        <!-- Repeat pattern for other blocks -->
+        <mj-text font-size="16px" color="#181C62" css-class="tight-text">
+          <h2>Fresh Perspectives</h2>
+        </mj-text>
+        <mj-text font-size="20px" css-class="tight-text" padding-bottom="20px">
+          <p>Tap into student creativity to address business challenges.</p>
+        </mj-text>
+        <mj-spacer height="20px" />
+        <mj-text font-size="16px" color="#181C62" css-class="tight-text">
+          <h2>Talent Pipeline</h2>
+        </mj-text>
+        <mj-text font-size="20px" css-class="tight-text" padding-bottom="20px">
+          <p>Identify potential long-term hires for your organisation.</p>
+        </mj-text>
+        <mj-spacer height="20px" />
+        <mj-text font-size="16px" color="#181C62" css-class="tight-text">
+          <h2>Help You with Your Project</h2>
+        </mj-text>
+        <mj-text font-size="20px" css-class="tight-text" padding-bottom="20px">
+          <p>
+            For projects your full-time staff have no time in tackling, our
+            interns can kickstart for them first too.
+          </p>
+        </mj-text>
+      </mj-column>
+      <mj-column width="5%"> </mj-column>
+      <mj-column css-class="hide-mobile" width="15%" padding="0 25px">
+        <mj-image src="https://imgur.com/0ZcfZId.png" padding="0" />
+      </mj-column>
+    </mj-section>
+
+    <!-- call-to-action -->
+    <!-- <mj-wrapper padding="50px 30px"> -->
+    <mj-wrapper css-class="hide-mobile" padding="60px 20px">
+      <mj-section border="1px solid #181C62" padding="20px 0px">
+        <!-- button -->
+        <mj-column width="50%" border="1px">
+          <mj-text padding="15px 25px" color="#181C62">
+            We look forward to connecting your organisation with our top talent.
+          </mj-text>
+          <mj-button
+            background-color="#181C62"
+            align="left"
+            href="https://forms.office.com/pages/responsepage.aspx?id=SJPOFSq-K0aPwOF2WpsgSgoIf66Q5jpJrrQeJlY2LWRUM1RZUEYyMkUxR0tPRjcwNFBCMkxQMkZSOC4u&route=shorturl"
+          >
+            Register your interest
+          </mj-button>
+        </mj-column>
+        <!-- disclaimer -->
+        <mj-column
+          width="20%"
+          padding-bottom="10px"
+          vertical-align="bottom"
+          border-left="1px solid #181C62"
+        >
+          <mj-text font-size="11px" padding="0" align="right">
+            <p>Alternatively, please scan this QR code</p>
+          </mj-text>
+        </mj-column>
+
+        <!-- qrcode -->
+        <mj-column width="30%" padding="0">
+          <mj-image
+            padding="16px"
+            src="https://imgur.com/6SsSnr2.png"
+            href="https://forms.office.com/pages/responsepage.aspx?id=SJPOFSq-K0aPwOF2WpsgSgoIf66Q5jpJrrQeJlY2LWRUM1RZUEYyMkUxR0tPRjcwNFBCMkxQMkZSOC4u&route=shorturl"
+          />
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- mobile cta -->
+    <mj-wrapper css-class="hide-desktop">
+      <mj-section>
+        <mj-column>
+          <mj-image
+            src="https://imgur.com/4QwWG1S.png"
+            alt=""
+            width="24px"
+            align="right"
+          />
+        </mj-column>
+      </mj-section>
+
+      <mj-section>
+        <mj-column width="50%" border="1px">
+          <mj-text
+            padding="15px 30px"
+            align="center"
+            color="#181C62"
+            font-size="20px"
+          >
+            We look forward to connecting your organisation with our top talent.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section>
+        <mj-column>
+          <mj-button
+            background-color="#181C62"
+            href="https://forms.office.com/pages/responsepage.aspx?id=SJPOFSq-K0aPwOF2WpsgSgoIf66Q5jpJrrQeJlY2LWRUM1RZUEYyMkUxR0tPRjcwNFBCMkxQMkZSOC4u&route=shorturl"
+            line-height="1.2"
+          >
+            <h2>Register your interest</h2>
+          </mj-button>
+        </mj-column>
+      </mj-section>
+
+      <mj-section padding="0">
+        <mj-column>
+          <mj-divider width="80px" border-color="#181C62" border-width="2px" />
+        </mj-column>
+      </mj-section>
+      <mj-section padding="0">
+        <mj-column vertical-align="bottom" width="80%">
+          <mj-text padding="0px 120px" align="center" font-size="12px">
+            Alternatively, please scan this QR code
+          </mj-text>
+        </mj-column>
+      </mj-section>
+      <mj-section>
+        <!-- qrcode -->
+        <mj-column width="250px" padding="0">
+          <mj-image
+            src="https://imgur.com/6SsSnr2.png"
+            href="https://forms.office.com/pages/responsepage.aspx?id=SJPOFSq-K0aPwOF2WpsgSgoIf66Q5jpJrrQeJlY2LWRUM1RZUEYyMkUxR0tPRjcwNFBCMkxQMkZSOC4u&route=shorturl"
+          />
+        </mj-column>
+      </mj-section>
+
+      <mj-section>
+        <mj-column>
+          <mj-image
+            src="https://imgur.com/y9i3GeB.png"
+            alt=""
+            width="24px"
+            align="left"
+          />
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- <mj-section
+      background-url="assets/footer/footer.png"
+      background-size="contain"
+      background-repeat="no-repeat"
+      ><mj-column> <mj-spacer height="40px" /> </mj-column
+    ></mj-section> -->
+
+    <!-- footer -->
+    <mj-section background-color="#181C62">
+      <mj-column width="25%"> </mj-column>
+      <mj-group width="50%">
+        <mj-column>
+          <mj-image
+            src="https://imgur.com/MZ1TT7V.png"
+            alt=""
+            width="30px"
+            padding="0"
+            href="https://www.facebook.com/NTUpreneur/"
+        /></mj-column>
+        <mj-column>
+          <mj-image
+            src="https://imgur.com/LcmLhdR.png"
+            alt=""
+            width="30px"
+            padding="0"
+            href="https://www.instagram.com/ntupreneur/?hl=en"
+        /></mj-column>
+        <mj-column>
+          <mj-image
+            src="https://imgur.com/mX2DLPP.png"
+            alt=""
+            width="30px"
+            padding="0"
+            href="https://www.linkedin.com/school/ntupreneur/posts/?feedView=all"
+        /></mj-column>
+        <mj-column>
+          <mj-image
+            src="https://imgur.com/E7rqQb1.png"
+            alt=""
+            width="30px"
+            padding="0"
+            href="https://www.tiktok.com/@ntupreneur"
+        /></mj-column>
+      </mj-group>
+      <mj-column width="25%"> </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
